@@ -1,0 +1,16 @@
+[package]
+name = "mctk"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+impellers = { version = "0.2.0", default-features = false, features = [
+    "sys",
+    "default",
+    "prebuilt_libs",
+] }
+glfw = { version = "0.59", features = ["vulkan"] }
+ash = { version = "0.38" }
+glow = { version = "0.16" }
+image = { version = "0.25", default-features = false, features = ["jpeg"] }
+skia-bindings = { version = "0.89.0" }
